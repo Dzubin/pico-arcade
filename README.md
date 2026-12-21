@@ -291,3 +291,9 @@ To add a game: write `games/NAME.c` and `games/NAME.h`, put it in
   `PF_LCD_MADCTL` in `platform/picosystem/pf_pins.h`.
 - The status line along the bottom shows the score, time and hearts.
 - Colours are bright and saturated; red is kept for shapes, not for text.
+
+## License
+
+MIT, see `LICENSE` (Copyright (c) 2026 Thomas Dzubin). The vendored
+`picocalc-text-starter-main/` and the 8 by 10 font in `bonus/platform/` are by
+Blair Leduc and keep their own licenses (their `LICENSE` files).
